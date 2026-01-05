@@ -1,0 +1,23 @@
+@use "./variebles" as v;
+
+@mixin box-style {
+    margin-top: 100px;
+    width: 300px;
+    border: 2px solid v.$main-border-color;
+    background-color: v.$main-bg-color;
+    color: v.$main-text-color;
+    text-align: center;
+    border-radius: 10px;
+}
+
+@mixin btn-style {
+    border: none;
+    background-color: v.$main-bg-color;
+    color: v.$main-text-color;
+}
+
+@mixin cost-style {
+    text-decoration-line: none;
+    display: block;
+    margin-bottom: 5px;
+}
